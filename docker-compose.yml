@@ -12,8 +12,8 @@ services:
 # ───────────────────────── BACK ──────────────────────────
   backend:
     build:
-      context: ./             
-      dockerfile: backend/Dockerfile
+      context: ./backend
+      dockerfile: Dockerfile
     environment:
       # ① JDBC URL
       SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/devopsdb?allowPublicKeyRetrieval=true&useSSL=false&serverTimezone=UTC
